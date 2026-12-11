@@ -1,0 +1,22 @@
+[project]
+name = "semantic-product-recommendation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "authlib>=1.9.11",
+    "bcrypt>=5.1.0",
+    "chromadb>=1.5.9",
+    "fastapi[all]>=0.165.2",
+    "jose>=1.0.0",
+    "pandas>=3.1.2",
+    "passlib>=1.9.6",
+    "pillow>=13.0.0",
+    "python-jose[cryptography]>=3.5.0",
+    "requests>=2.34.2",
+    "sentence-transformers>=6.3.0",
+    "sqlmodel>=0.0.50",
+    "torch>=2.15.0",
+    "tzdata>=2026.6",
+]
